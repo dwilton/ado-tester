@@ -1,0 +1,7 @@
+interface:
+  display_name: "ADO Tester"
+  short_description: "Design and execute Azure DevOps test plans"
+  icon_small: "./assets/azure-devops.png"
+  icon_large: "./assets/azure-devops.png"
+  brand_color: "#0078D4"
+  default_prompt: "Use $ado-tester to draft, review, create, or execute Azure DevOps test plans with traceable test cases and evidence."
